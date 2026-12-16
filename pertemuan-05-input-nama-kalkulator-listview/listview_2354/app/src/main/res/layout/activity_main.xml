@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3E5F5"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <EditText
+        android:id="@+id/search_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Cari negara..."
+        android:background="@android:drawable/edit_text"
+        android:padding="12dp"
+        android:textColor="#4A148C"
+        android:textColorHint="#9C27B0"
+        android:drawableStart="@android:drawable/ic_menu_search"
+        android:layout_marginBottom="12dp"
+        android:imeOptions="actionSearch"
+        android:inputType="text" />
+
+    <ListView
+        android:id="@+id/list_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="#CE93D8"
+        android:dividerHeight="1dp" />
+</LinearLayout>
