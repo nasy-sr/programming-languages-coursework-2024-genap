@@ -1,4 +1,3 @@
-﻿# Pertemuan 7 - Data Storage & Data Persistence
 # Pertemuan 7 - Data Storage & Data Persistence
 
 Mata kuliah: Programming Languages (Kelas 2A, Periode 2024/2025 Genap)  
