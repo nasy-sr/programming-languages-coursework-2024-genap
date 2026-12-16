@@ -1,0 +1,17 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item android:id="@+id/softdrink" android:title="🥤 Softdrink" />
+    <item android:id="@+id/coffee" android:title="☕ Coffee" />
+    <item android:id="@+id/milk" android:title="🥛 Milk" />
+    <item android:id="@+id/tea" android:title="🍵 Tea" />
+    <item android:id="@+id/syrup" android:title="🧃 Syrup" />
+    <item android:id="@+id/milkshake" android:title="🧋 Milkshake" />
+    <item android:id="@+id/fruity_juice" android:title="🍹 Fruity Juice" />
+
+    <item
+        android:id="@+id/action_settings"
+        android:title="⚙️ Lainnya"
+        android:orderInCategory="100"
+        app:showAsAction="never" />
+</menu>

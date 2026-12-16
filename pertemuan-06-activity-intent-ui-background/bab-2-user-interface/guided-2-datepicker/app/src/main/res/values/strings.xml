@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">GD2_DatePicker_2354</string>
+    <string name="title_activity_2">Hasil Tanggal</string>
+    <string name="birth_date_text">Tanggal lahir Anda: %1$s</string>
+</resources>

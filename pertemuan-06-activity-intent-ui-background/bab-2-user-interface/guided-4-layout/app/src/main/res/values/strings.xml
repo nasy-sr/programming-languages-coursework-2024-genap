@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">GD4_ActionBar</string>
+    <string name="softdrink">Softdrink</string>
+    <string name="coffee">Coffee</string>
+    <string name="milk">Milk</string>
+    <string name="tea">Tea</string>
+    <string name="syrup">Syrup</string>
+    <string name="milkshake">Milkshake</string>
+    <string name="fruity_juice">Fruity Juice</string>
+    <string name="overflow">Lainnya</string>
+    <string name="hello">Pilih minuman</string>
+    <string name="Hasil">Hasil Pilihan akan muncul di sini</string>
+    <string name="you_chose">You chose %1$s</string>
+</resources>
+

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ActivityIntent</string>
+    <string name="next_activity">Next Activity</string>
+    <string name="back_to_main">Back to Main</string>
+    <string name="welcome">Welcome!</string>
+    <string name="this_is_activity2">This is Activity 2</string>
+</resources>

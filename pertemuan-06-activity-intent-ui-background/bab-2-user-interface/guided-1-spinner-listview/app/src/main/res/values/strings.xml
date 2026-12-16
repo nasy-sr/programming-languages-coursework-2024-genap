@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nama Aplikasi -->
+    <string name="app_name">GD1_Spinner_Nasywa</string>
+
+    <!-- Judul Prompt Spinner -->
+    <string name="pilih_item">Pilih Bahan</string>
+
+    <!-- String Array untuk Spinner -->
+    <string-array name="spinner_menu">
+        <item>Parsley</item>
+        <item>Olive Oil</item>
+        <item>Spaghetti</item>
+        <item>Fried Garlic</item>
+    </string-array>
+
+    <!-- String Array untuk ListView -->
+    <string-array name="listview_entries">
+        <item>Parsley</item>
+        <item>Olive Oil</item>
+        <item>Spaghetti</item>
+        <item>Fried Garlic</item>
+    </string-array>
+</resources>

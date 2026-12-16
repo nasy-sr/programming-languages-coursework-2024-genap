@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">GD3_SimpleDialog_2354</string>
+    <string name="food1">Bebek Peking</string>
+    <string name="food2">Janji Jiwa Coffee</string>
+    <string name="food3">Martabak Nutella</string>
+    <string name="Question">Pertanyaan</string>
+    <string name="confirm_message">Do you want %1$s?</string>
+</resources>
