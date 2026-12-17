@@ -17,6 +17,8 @@ Repositori arsip tugas praktikum, proyek latihan, dokumentasi, dan laporan untuk
 | `pertemuan-09-sqlite/` | SQLite Database (DB Browser for SQLite, `SQLiteOpenHelper`, dan operasi CRUD) |
 | `pertemuan-11-google-maps-api/` | Google Maps API (Peta interaktif, pencarian & *reverse geocoding*, pelacakan lokasi, dan *marker*) |
 | `pertemuan-12-contacts/` | Contacts (Manajemen kontak, *custom adapter*, pencarian/hapus, dan form tambah kontak) |
+| `pertemuan-13-push-notification/` | Push Notification (FCM) |
+| `pertemuan-14-hardware/` | Hardware (CameraX, Sensor Proximity, dan Sensor Accelerometer) |
 
 ---
 
@@ -35,3 +37,6 @@ Setiap folder pertemuan umumnya memuat:
 1. *Clone* repositori ini ke komputer lokal:
    ```bash
    git clone [https://github.com/nasy-sr/programming-languages-coursework-2024-genap.git](https://github.com/nasy-sr/programming-languages-coursework-2024-genap.git)
+```
+2. Buka folder proyek Android Studio yang berada di dalam folder pertemuan terkait menggunakan **Android Studio**.
+3. Tunggu proses *Gradle sync* selesai, lalu jalankan aplikasi pada emulator atau perangkat Android yang terhubung.
