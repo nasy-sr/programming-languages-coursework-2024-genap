@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="colorPrimary">#B39DDB</color>
+    <color name="colorPrimaryDark">#7E57C2</color>
+    <color name="colorAccent">#CE93D8</color>
+
+    <color name="colorBackground">#F3E5F5</color>
+    <color name="colorText">#4A148C</color>
+    <color name="colorButtonText">#FFFFFF</color>
+
+    <color name="purple_200">#B39DDB</color>
+    <color name="purple_700">#7E57C2</color>
+    <color name="teal_200">#CE93D8</color>
+    <color name="black">#000000</color>
+
+</resources>

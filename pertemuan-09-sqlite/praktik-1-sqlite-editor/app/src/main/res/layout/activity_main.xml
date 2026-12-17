@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#F3E5F5">
+
+    <EditText
+        android:id="@+id/etName"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:padding="12dp"
+        android:hint="Enter student name"
+        android:background="@drawable/rounded_edittext"
+        android:textColor="#4A148C"
+        android:textColorHint="#9C27B0" />
+
+    <Button
+        android:id="@+id/btnStore"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:text="Store Data"
+        android:layout_marginTop="12dp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#BA68C8" />
+
+    <Button
+        android:id="@+id/btnGet"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:text="Get Data"
+        android:layout_marginTop="8dp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#AB47BC" />
+
+    <TextView
+        android:id="@+id/tvNames"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Stored Names"
+        android:textSize="16sp"
+        android:textColor="#4A148C"
+        android:padding="12dp"
+        android:background="#E1BEE7" />
+</LinearLayout>
+
