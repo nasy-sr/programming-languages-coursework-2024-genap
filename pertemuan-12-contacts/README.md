@@ -10,7 +10,7 @@ Tugas: mengerjakan proyek Guided Contacts, memodifikasi tampilan serta fitur apl
 | Folder / File | Keterangan |
 | :--- | :--- |
 | `contacts_2354/` | Proyek Android Studio lengkap (`AdapterContact.java`, `InsertContact.java`, `ListViewContact.java`, `ModelContact.java`, dan komponen terkait) |
-| `screenshots/` | Screenshot hasil aplikasi dan proses pengerjaan |
+| `screenshots/` | Screenshot hasil aplikasi dan proses pengerjaan (termasuk subfolder `done/`) |
 | `laporan/LAP12_2354.pdf` | Laporan lengkap praktikum |
 
 ---
@@ -22,9 +22,22 @@ Tugas: mengerjakan proyek Guided Contacts, memodifikasi tampilan serta fitur apl
 * **Tampilan Aplikasi:**
 
 <p align="center">
-  <img src="screenshots/contacts-1.png" width="240" alt="Tampilan Aplikasi Contacts 1" />
-  <img src="screenshots/contacts-2.png" width="240" alt="Tampilan Aplikasi Contacts 2" />
+  <img src="screenshots/Gambar%20WhatsApp%202025-07-03%20pukul%2004.48.15_58be3cff.jpg" width="200" alt="Screenshot Contacts 1" />
+  <img src="screenshots/Gambar%20WhatsApp%202025-07-03%20pukul%2004.48.22_beb5ddcf.jpg" width="200" alt="Screenshot Contacts 2" />
+  <img src="screenshots/Gambar%20WhatsApp%202025-07-03%20pukul%2004.48.24_d1203d8d.jpg" width="200" alt="Screenshot Contacts 3" />
+  <img src="screenshots/Gambar%20WhatsApp%202025-07-03%20pukul%2004.48.25_522576a8.jpg" width="200" alt="Screenshot Contacts 4" />
+  <img src="screenshots/Gambar%20WhatsApp%202025-07-03%20pukul%2004.48.25_e1aa8e0e.jpg" width="200" alt="Screenshot Contacts 5" />
 </p>
+
+<p align="center">
+  <img src="screenshots/Gambar%20WhatsApp%202025-07-03%20pukul%2004.48.26_3e450c84.jpg" width="200" alt="Screenshot Contacts 6" />
+  <img src="screenshots/Gambar%20WhatsApp%202025-07-03%20pukul%2004.48.26_d884dc2c.jpg" width="200" alt="Screenshot Contacts 7" />
+  <img src="screenshots/Gambar%20WhatsApp%202025-07-03%20pukul%2004.48.27_3ac37694.jpg" width="200" alt="Screenshot Contacts 8" />
+  <img src="screenshots/Gambar%20WhatsApp%202025-07-03%20pukul%2004.48.27_45cf7a29.jpg" width="200" alt="Screenshot Contacts 9" />
+  <img src="screenshots/Gambar%20WhatsApp%202025-07-03%20pukul%2004.48.27_6d9ca9ba.jpg" width="200" alt="Screenshot Contacts 10" />
+</p>
+
+*(Jika ada screenshot tambahan yang berada di dalam subfolder `screenshots/done/`, cukup tambahkan tag `<img src="screenshots/done/NAMA_FILE.jpg" width="200" />` dengan nama file yang sesuai.)*
 
 ---
 
