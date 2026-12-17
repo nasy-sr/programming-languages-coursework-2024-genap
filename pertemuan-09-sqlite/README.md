@@ -33,7 +33,6 @@ Tugas: mengerjakan praktik Pembuatan Database SQLite dengan Editor, Pembuatan Da
 
 ![Tugas Guided 1 SQLite](screenshots/tugas-guided-1-sqlite.png)
 
-*(Catatan: pastikan nama file pada `screenshots/...png` sesuai dengan nama file gambar yang kamu unggah ke folder `screenshots/`.)*
 
 ---
 
