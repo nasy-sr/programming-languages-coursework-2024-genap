@@ -9,7 +9,8 @@ Tugas: membangun aplikasi peta interaktif menggunakan Google Maps API beserta pe
 
 | Folder | Keterangan |
 | :--- | :--- |
-| `google-maps-api-2354/` | Aplikasi peta interaktif berbasis Google Maps API (`com.example.mapsapi_2354`) |
+| `11/` | Proyek aplikasi peta interaktif berbasis Google Maps API |
+| `screenshots/` | Screenshot hasil aplikasi dan pengujian fitur |
 | `laporan/LAP10_2354.pdf` | Laporan lengkap praktikum |
 
 ---
@@ -20,13 +21,18 @@ Tugas: membangun aplikasi peta interaktif menggunakan Google Maps API beserta pe
 * **Pencarian & Reverse Geocoding (`MapsActivity`):** Menggunakan `Geocoder` untuk menerjemahkan nama lokasi menjadi koordinat dan menggerakkan kamera peta, menampilkan notifikasi saat lokasi tidak ditemukan, serta melakukan *reverse geocoding* untuk menampilkan alamat saat pengguna menekan titik pada peta.
 * **Pelacakan Lokasi & Marker Kustom:** Mengintegrasikan `FusedLocationProviderClient` dan izin `ACCESS_FINE_LOCATION`, `ACCESS_COARSE_LOCATION`, serta `INTERNET` untuk menampilkan posisi pengguna, menggunakan warna/ikon *marker* kustom, dan menyimpan API Key pada `google_maps_api.xml`.
 
-![Hasil Aplikasi Google Maps API](screenshots/google-maps-api.jpg)
+### Tampilan Aplikasi
 
+<p align="center">
+  <img src="screenshots/Gambar%20WhatsApp%202025-06-14%20pukul%2017.55.02_93ea6aec.jpg" width="240" alt="Tampilan Peta dan Pencarian 1" />
+  <img src="screenshots/Gambar%20WhatsApp%202025-06-25%20pukul%2003.55.57_740d9984.jpg" width="240" alt="Tampilan Peta dan Pencarian 2" />
+  <img src="screenshots/Gambar%20WhatsApp%202025-06-25%20pukul%2003.55.58_db141bd2.jpg" width="240" alt="Tampilan Peta dan Pencarian 3" />
+</p>
 
 ---
 
 ## Cara Menjalankan
 
 1. Clone repositori ini ke komputer lokal.
-2. Buka folder proyek `google-maps-api-2354` di Android Studio.
+2. Buka folder proyek `11` di Android Studio.
 3. Pastikan API Key Google Maps sudah terpasang di `google_maps_api.xml` dan izin lokasi aktif, tunggu proses Gradle *sync* selesai, lalu jalankan pada perangkat atau emulator Android.
