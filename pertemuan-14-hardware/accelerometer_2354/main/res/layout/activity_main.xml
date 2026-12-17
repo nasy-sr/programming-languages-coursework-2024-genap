@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="#F3E5F5">
+
+    <TextView
+        android:id="@+id/textX"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="X:"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/purple_dark"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:id="@+id/textY"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Y:"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/purple_dark"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:id="@+id/textZ"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Z:"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/purple_dark"/>
+
+    <TextView
+        android:id="@+id/textStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Status: "
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/purple_dark"
+        android:layout_marginTop="24dp"/>
+
+</LinearLayout>
+
