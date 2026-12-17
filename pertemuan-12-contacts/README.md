@@ -22,9 +22,11 @@ Tugas: mengerjakan proyek Guided Contacts, memodifikasi tampilan serta fitur apl
 * **Tampilan Aplikasi:**
 
 <p align="center">
-  <img src="screenshots/Gambar%20WhatsApp%202025-07-03%20pukul%2004.48.25_e1aa8e0e.jpg" width="220" alt="Form Tambah Kontak" />
-  <img src="screenshots/Gambar%20WhatsApp%202025-07-03%20pukul%2004.48.24_d1203d8d.jpg" width="220" alt="Pencarian Kontak & Hapus" />
-  <img src="screenshots/Gambar%20WhatsApp%202025-07-03%20pukul%2004.48.26_d884dc2c.jpg" width="220" alt="Detail & Pencarian Kontak" />
+  <img src="screenshots/Gambar%20WhatsApp%202025-07-03%20pukul%2004.48.25_e1aa8e0e.jpg" width="200" alt="Form Tambah Kontak" />
+  <img src="screenshots/Gambar%20WhatsApp%202025-07-03%20pukul%2004.48.26_d884dc2c.jpg" width="200" alt="Tampilan Kontak" />
+  <img src="screenshots/Gambar%20WhatsApp%202025-07-03%20pukul%2004.48.27_3ac37694.jpg" width="200" alt="Tampilan Kontak" />
+  <img src="screenshots/Gambar%20WhatsApp%202025-07-03%20pukul%2004.48.27_45cf7a29.jpg" width="200" alt="Tampilan Kontak" />
+  <img src="screenshots/Gambar%20WhatsApp%202025-07-03%20pukul%2004.48.27_6d9ca9ba.jpg" width="200" alt="Tampilan Kontak" />
 </p>
 
 
