@@ -37,6 +37,7 @@ Setiap folder pertemuan umumnya memuat:
 1. *Clone* repositori ini ke komputer lokal:
    ```bash
    git clone [https://github.com/nasy-sr/programming-languages-coursework-2024-genap.git](https://github.com/nasy-sr/programming-languages-coursework-2024-genap.git)
-```
-2. Buka folder proyek Android Studio yang berada di dalam folder pertemuan terkait menggunakan **Android Studio**.
+   ```
+
+2. Buka **Android Studio**, lalu pilih **Open** dan arahkan ke folder proyek di dalam pertemuan yang diinginkan (bukan folder root repositori).
 3. Tunggu proses *Gradle sync* selesai, lalu jalankan aplikasi pada emulator atau perangkat Android yang terhubung.
