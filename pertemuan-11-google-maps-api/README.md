@@ -1,24 +1,32 @@
-﻿# Pertemuan 11 - Google Maps API
+# Pertemuan 11 - Google Maps API
 
-Mata kuliah: Programming Languages (Kelas 2A, Periode 2024/2025 Genap)
-Dosen pengajar: Elika Thea Kirana, S.T., M.Kom.
+Mata kuliah: Programming Languages (Kelas 2A, Periode 2024/2025 Genap)  
+Dosen pengajar: Elika Thea Kirana, S.T., M.Kom.  
 
-Tugas: mengerjakan proyek Guided Google Maps API dan menambahkan fitur eksplorasi (lokasi saya / Fused Location Provider, pencarian lokasi dengan Geocoding, reverse geocoding saat klik peta, custom marker icon, serta penyimpanan lokasi dengan Room).
+Tugas: membangun aplikasi peta interaktif menggunakan Google Maps API beserta pencarian lokasi, pelacakan posisi pengguna, dan modifikasi antarmuka serta fitur, lalu menyusun laporan praktikum.
 
-## Isi
+## Isi Repository
 
 | Folder | Keterangan |
-|---|---|
-| `mapsapi_2354/main/` | Kode sumber & resource (`MapsActivity.java`, `AppDatabase.java`, `LocationDao.java`, `LocationEntity.java`, `activity_maps.xml`, `custom_marker.png`, dll.) |
-| `screenshots/` | Screenshot hasil aplikasi dan cuplikan kode |
+| :--- | :--- |
+| `google-maps-api-2354/` | Aplikasi peta interaktif berbasis Google Maps API (`com.example.mapsapi_2354`) |
+| `laporan/LAP10_2354.pdf` | Laporan lengkap praktikum |
 
-*(Catatan keamanan: nilai API key pada `mapsapi_2354/main/res/values/google_maps_api.xml` diganti menjadi `YOUR_GOOGLE_MAPS_API_KEY`, dan laporan/gambar yang menampilkan API key asli tidak diunggah ke repository.)*
+---
 
-## Cuplikan Hasil Aplikasi
+## Rincian Fitur & Modifikasi
 
-![Hasil 1](screenshots/Gambar%20WhatsApp%202025-06-25%20pukul%2003.55.57_740d9984.jpg)
+* **Layout & Tema UI (`activity_maps.xml`):** Menggunakan `RelativeLayout` dengan latar belakang ungu lembut (`@color/soft_purple` / `#EDE7F6`), kolom pencarian `AutoCompleteTextView` (`Cari lokasi...`), tombol `Cari` dan `Lokasi Saya` berbentuk membulat (`@drawable/rounded_button`), serta `FrameLayout` untuk menampung `SupportMapFragment`.
+* **Pencarian & Reverse Geocoding (`MapsActivity`):** Menggunakan `Geocoder` untuk menerjemahkan nama lokasi menjadi koordinat dan menggerakkan kamera peta, menampilkan notifikasi saat lokasi tidak ditemukan, serta melakukan *reverse geocoding* untuk menampilkan alamat saat pengguna menekan titik pada peta.
+* **Pelacakan Lokasi & Marker Kustom:** Mengintegrasikan `FusedLocationProviderClient` dan izin `ACCESS_FINE_LOCATION`, `ACCESS_COARSE_LOCATION`, serta `INTERNET` untuk menampilkan posisi pengguna, menggunakan warna/ikon *marker* kustom, dan menyimpan API Key pada `google_maps_api.xml`.
 
-## Cara menjalankan
-1. Clone repository ini dan buat proyek Android Studio (atau salin folder `mapsapi_2354/main/` ke `app/src/main/`).
-2. Isi `google_maps_api.xml` dengan Google Maps API Key Anda sendiri.
-3. Sync Gradle dan Run pada emulator atau perangkat Android.
+![Hasil Aplikasi Google Maps API](screenshots/google-maps-api.jpg)
+
+
+---
+
+## Cara Menjalankan
+
+1. Clone repositori ini ke komputer lokal.
+2. Buka folder proyek `google-maps-api-2354` di Android Studio.
+3. Pastikan API Key Google Maps sudah terpasang di `google_maps_api.xml` dan izin lokasi aktif, tunggu proses Gradle *sync* selesai, lalu jalankan pada perangkat atau emulator Android.
