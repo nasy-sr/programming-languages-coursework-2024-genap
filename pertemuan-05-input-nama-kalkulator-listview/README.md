@@ -24,7 +24,7 @@ Assignment: Complete the exercises in Material 05-02 (Name Input Application, Ca
 * **Data Reset:** Provides a *Hapus* button to clear both the input field and the result text at once.
 
 <p align="center">
-  <img src="screenshots/inputnama.jpeg" width="220" alt="Name Input Application" />
+  <img src="screenshots/inputnama.jpeg" width="300" alt="Name Input Application" />
 </p>
 
 ### 2. Calculator Application (`kalkulator_2354`)
@@ -32,7 +32,7 @@ Assignment: Complete the exercises in Material 05-02 (Name Input Application, Ca
 * **UI Modifications:** Uses a consistent pastel purple theme across input fields and result display, circular operation buttons with a dark purple gradient effect, and a broom icon on the *Bersihkan* button.
 
 <p align="center">
-  <img src="screenshots/kalkulator.jpeg" width="220" alt="Calculator Application" />
+  <img src="screenshots/kalkulator.jpeg" width="300" alt="Calculator Application" />
 </p>
 
 ### 3. ListView Application (`listview_2354`)
@@ -40,7 +40,7 @@ Assignment: Complete the exercises in Material 05-02 (Name Input Application, Ca
 * **User Interaction:** Displays a `Toast` notification when selecting a country item or performing a search.
 
 <p align="center">
-  <img src="screenshots/listview.jpeg" width="420" alt="ListView Application" />
+  <img src="screenshots/listview.jpeg" width="680" alt="ListView Application" />
 </p>
 
 ---
