@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ungu_soft">
+
+    <EditText
+        android:id="@+id/etNama"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_nama"
+        android:inputType="textPersonName"
+        android:minHeight="48dp"
+        android:backgroundTint="@color/ungu_gelap"
+        android:textColor="@color/ungu_text"
+        android:textColorHint="@color/ungu_text"/>
+
+    <EditText
+        android:id="@+id/etPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_nomor"
+        android:inputType="phone"
+        android:minHeight="48dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="@color/ungu_gelap"
+        android:textColor="@color/ungu_text"
+        android:textColorHint="@color/ungu_text"/>
+
+    <Button
+        android:id="@+id/btnSimpan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Simpan Kontak"
+        android:textColor="@color/white"
+        android:background="@drawable/btn_rounded"
+        android:minHeight="48dp"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>
+

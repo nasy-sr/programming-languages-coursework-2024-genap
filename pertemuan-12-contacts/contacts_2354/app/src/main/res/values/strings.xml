@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Contacts App</string>
+    <string name="hint_nama">Nama Kontak</string>
+    <string name="hint_nomor">Nomor Telepon</string>
+    <string name="simpan">Simpan</string>
+</resources>
+
+

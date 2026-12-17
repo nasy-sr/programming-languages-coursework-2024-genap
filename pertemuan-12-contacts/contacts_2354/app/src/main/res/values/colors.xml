@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Soft Purple Theme -->
+    <color name="ungu_soft">#EADCF8</color>        <!-- background / card -->
+    <color name="ungu_gelap">#9B59B6</color>       <!-- tombol utama -->
+    <color name="ungu_terang">#DCC6E0</color>      <!-- accent atau highlight -->
+    <color name="ungu_text">#5D3A8A</color>        <!-- teks -->
+
+    <!-- Standard Material Colors (optional default) -->
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#9C27B0</color>
+    <color name="purple_700">#7B1FA2</color>
+    <color name="teal_200">#80CBC4</color>
+    <color name="teal_700">#00796B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
+
+
+

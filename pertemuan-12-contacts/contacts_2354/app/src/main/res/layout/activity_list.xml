@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/ungu_soft">
+
+    <Button
+        android:id="@+id/btnAdd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tambah Kontak"
+        android:textColor="@color/white"
+        android:background="@drawable/btn_rounded"
+        android:minHeight="48dp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Kolom Pencarian -->
+    <SearchView
+        android:id="@+id/searchView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:queryHint="Cari nama kontak..."
+        android:iconifiedByDefault="false"
+        android:layout_marginBottom="8dp"
+        android:background="@android:color/white"/>
+
+    <!-- Daftar Kontak -->
+    <ListView
+        android:id="@+id/listKontak"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@drawable/btn_rounded"
+        android:dividerHeight="1dp"/>
+</LinearLayout>
+

@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Contacts_2354" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Warna utama -->
+        <item name="colorPrimary">@color/ungu_gelap</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Warna sekunder -->
+        <item name="colorSecondary">@color/ungu_terang</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Latar belakang -->
+        <item name="android:colorBackground">@color/ungu_soft</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/ungu_gelap</item>
+    </style>
+</resources>
+
+
