@@ -22,22 +22,25 @@ Tugas: mengerjakan proyek Guided materi Hardware (sensor Proximity, sensor Accel
 * **Preview & Pengambilan Foto:** Menggunakan CameraX (`PreviewView`, `ImageCapture`, `CameraSelector`) yang diikat ke *lifecycle* activity untuk menampilkan *live preview* kamera belakang, mengambil foto melalui tombol **Ambil Foto**, menyimpan hasil ke penyimpanan perangkat, serta menampilkan notifikasi `Toast`.
 * **Izin & Tema:** Menangani *runtime permission* kamera (`CAMERA`) serta memakai tema kustom bernuansa ungu *soft* dengan `Toolbar` manual dan tombol membulat.
 
+<p align="center">
+  <img src="screenshots/camera-2354.png" width="240" alt="Aplikasi Camera 2354" />
+</p>
+
 ### 2. Aplikasi Sensor Proximity (`proximity_2354`)
 * **Deteksi Jarak Objek:** Memanfaatkan `SensorManager`, `Sensor.TYPE_PROXIMITY`, dan `SensorEventListener` di `MainActivity` untuk memantau perubahan jarak (`event.values[0]`) dan memperbarui status tampilan secara *real-time*.
 * **Tampilan & Tema:** Menampilkan status deteksi objek di tengah layar dengan tema kustom ungu *soft* (`purple_primary`, `purple_dark`, `white`).
+
+<p align="center">
+  <img src="screenshots/proximity-2354.png" width="420" alt="Aplikasi Proximity 2354" />
+</p>
 
 ### 3. Aplikasi Sensor Accelerometer (`accelerometer_2354`)
 * **Pembacaan Sumbu & Status Gerak:** Menggunakan `SensorManager`, `Sensor.TYPE_ACCELEROMETER`, dan `SensorEventListener` untuk menampilkan nilai sumbu **X**, **Y**, dan **Z** secara *real-time* serta menghitung delta perubahan untuk menentukan status **Diam** atau **Digerakkan** (menggantikan pendekatan *toast* guncangan agar lebih stabil terhadap *noise*/gravitasi).
 * **Tampilan & Tema:** Menata nilai sumbu dan status secara vertikal di tengah layar dengan nuansa ungu *soft* yang seragam dengan modul lainnya.
 
-### Tampilan Aplikasi
-
 <p align="center">
-  <img src="screenshots/camera-2354.png" width="210" alt="Aplikasi Camera 2354" />
-  <img src="screenshots/proximity-2354.png" width="210" alt="Aplikasi Proximity 2354" />
-  <img src="screenshots/accelerometer-2354.png" width="210" alt="Aplikasi Accelerometer 2354" />
+  <img src="screenshots/accelerometer-2354.png" width="420" alt="Aplikasi Accelerometer 2354" />
 </p>
-
 
 ---
 
